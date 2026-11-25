@@ -6,17 +6,26 @@ Diablo II: Resurrected mods by **celloboy126** on jsp, Nexus Mods and Traderie.
 
 **[한국어 설치 및 문제 해결 안내](README.ko.md)**
 
+## November 25 update
+
+All five standalone ZIPs match the mod packages bundled in Multigate 0.17.12. This refresh includes the JSON-drawn panel/button work, updated screen and chat badges, gold controls and keyboard shortcuts. Main/partial include the recent applicable particle and texture reductions; already-disabled filler effects stay disabled. Partial also receives main's extended roomtile guide-light pattern and empty overrides for unused UI sprites and music to keep extracted-data expansion smaller. Other hand-placed lighting remains variant-specific.
+
+- **Partial:** use the lowest graphics settings. Private in-game remakes can still produce a black world; use the normal lobby workflow if that occurs. Do not restore the culled shaders to work around it.
+- **Mod hotkeys:** the Loot Filter shortcut can travel toward Act IV River of Flame when in waypoint range with line of sight, using the updated mod and `-txt`. Set its binding consistently across accounts (V is the launcher default). The quest-panel clean exit uses the configured Quest binding (launcher default Y). Restart D2R after replacing mod files.
+- **Experimental launcher option:** Configure → Make/Join → “Broadcast waypoint hotkey after follower arrivals (test)” is off by default. It presses the configured key on the active maker and the arriving support; a second checkbox includes other arriving followers. It may move the active character. Automatic mode only; secure mode keeps its no-arrival-read behavior. With the option on, ordinary broadcasting can reach active support characters during travel. Support-only physical-key isolation is not provided, and automatic broadcast travel still needs wider testing.
+
+
 ## Download the mods
 
-**Last updated: November 12, 2026.** Open the **[latest mod release](https://github.com/celloboy126/lowHD/releases/latest)** and download a ZIP under **Assets**, or use these direct links:
+**Last updated: November 25, 2026.** Open the **[latest mod release](https://github.com/celloboy126/lowHD/releases/latest)** and download a ZIP under **Assets**, or use these direct links:
 
 | Download | Purpose | Updated |
 | --- | --- | --- |
-| [lowHDmain.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.11.12/lowHDmain.zip) | Main performance variant | November 12, 2026 |
-| [lowHDfiller.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.11.12/lowHDfiller.zip) | Filler accounts | November 10, 2026 |
-| [lowHDmin.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.11.12/lowHDmin.zip) | Minimal visuals | November 12, 2026 |
-| [lowHDpartial.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.11.12/lowHDpartial.zip) | More retained game visuals | November 12, 2026 |
-| [QoL.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.11.12/QoL.zip) | Original graphics with QoL improvements | November 10, 2026 |
+| [lowHDmain.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.11.25/lowHDmain.zip) | Main performance variant | November 25, 2026 |
+| [lowHDfiller.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.11.25/lowHDfiller.zip) | Filler accounts | November 25, 2026 |
+| [lowHDmin.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.11.25/lowHDmin.zip) | Minimal visuals | November 25, 2026 |
+| [lowHDpartial.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.11.25/lowHDpartial.zip) | More retained game visuals | November 25, 2026 |
+| [QoL.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.11.25/QoL.zip) | Original graphics with QoL improvements | November 25, 2026 |
 
 Use these ZIP assets, **not GitHub's automatic source-code archives**. The [0.17.10 launcher](https://github.com/celloboy126/D2R-Multigate-Launcher/releases/latest) bundles the same verified mod contents and offers installation tools.
 
@@ -56,7 +65,7 @@ GitHub records each release asset's `download_count` in the [public release API]
 
 ## Credits and contact
 
-Original credits inside the packages are retained. Inspired by Gimli's TinyMod, mininexus mod, and numerous modders on Inven. By celloboy126, with Codex.
+Original credits inside the packages are retained. Inspired by Gimli's TinyMod, [miniS](https://www.caimogu.cc/post/2345582.html) by [老司机阿猫](https://www.caimogu.cc/user/560236.html) on Caimogu, and numerous modders on Inven. By celloboy126, with Codex.
 
 [Launcher and documentation](https://github.com/celloboy126/D2R-Multigate-Launcher) · [Discord: celloboy126](https://discord.com/users/754143383978508379)
 
