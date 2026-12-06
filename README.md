@@ -1,33 +1,35 @@
 # lowHD + D2R QoL
 
-[Restore panel backgrounds and click blocking](RESTORE-PANELS.md#english)
 
 Diablo II: Resurrected mods by **celloboy126** on jsp, Nexus Mods and Traderie.
 
 **[한국어 설치 및 문제 해결 안내](README.ko.md)**
 
-## November 25 update
 
-All five standalone ZIPs match the mod packages bundled in Multigate 0.17.12. This refresh includes the JSON-drawn panel/button work, updated screen and chat badges, gold controls and keyboard shortcuts. Main/partial include the recent applicable particle and texture reductions; already-disabled filler effects stay disabled. Partial also receives main's extended roomtile guide-light pattern and empty overrides for unused UI sprites and music to keep extracted-data expansion smaller. Other hand-placed lighting remains variant-specific.
+## December 6 update
 
-- **Partial:** use the lowest graphics settings. Private in-game remakes can still produce a black world; use the normal lobby workflow if that occurs. Do not restore the culled shaders to work around it.
-- **Mod hotkeys:** the Loot Filter shortcut can travel toward Act IV River of Flame when in waypoint range with line of sight, using the updated mod and `-txt`. Set its binding consistently across accounts (V is the launcher default). The quest-panel clean exit uses the configured Quest binding (launcher default Y). Restart D2R after replacing mod files.
-- **Experimental launcher option:** Configure → Make/Join → “Broadcast waypoint hotkey after follower arrivals (test)” is off by default. It presses the configured key on the active maker and the arriving support; a second checkbox includes other arriving followers. It may move the active character. Automatic mode only; secure mode keeps its no-arrival-read behavior. With the option on, ordinary broadcasting can reach active support characters during travel. Support-only physical-key isolation is not provided, and automatic broadcast travel still needs wider testing.
+Fresh lowHD/QoL packages are bundled with Multigate 0.18.0. This update improves visual recognition, make/join reliability, navigation configuration, and lowHDpartial town surfaces and character-selection scenery. QoL restores the original in-game panels while retaining its quick make/join lobby, and omits redundant stock assets when layered over extracted data.
+
+Scouting builds on recent groundbreaking work by Balance/taste12 on Inven on the Summoner arrow. Thanks to their work and the wider modding community.
+
+- **MPQ tool:** the release includes the lightweight D2R MPQ Converter for packing/unpacking mod folders. **lowHDpartial has demonstrated improved performance in true MPQ form** in the author's testing; results depend on hardware and setup. Close D2R before converting/swapping a mod and retain a backup.
+- **Hotkeys:** the mod's Loot Filter shortcut is fixed travel toward Act IV River of Flame, a common Battle Orders meeting point. It does not follow an arbitrary selected waypoint destination. Match the game's key binding to the launcher setting.
+- Restart D2R after replacing mods. Keep partial on the lowest graphics settings. Preserve existing mod overrides when copying extracted assets.
 
 
 ## Download the mods
 
-**Last updated: November 25, 2026.** Open the **[latest mod release](https://github.com/celloboy126/lowHD/releases/latest)** and download a ZIP under **Assets**, or use these direct links:
+**Last updated: December 6, 2026.** Open the **[latest mod release](https://github.com/celloboy126/lowHD/releases/latest)** and download a ZIP under **Assets**, or use these direct links:
 
 | Download | Purpose | Updated |
 | --- | --- | --- |
-| [lowHDmain.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.11.25/lowHDmain.zip) | Main performance variant | November 25, 2026 |
-| [lowHDfiller.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.11.25/lowHDfiller.zip) | Filler accounts | November 25, 2026 |
-| [lowHDmin.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.11.25/lowHDmin.zip) | Minimal visuals | November 25, 2026 |
-| [lowHDpartial.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.11.25/lowHDpartial.zip) | More retained game visuals | November 25, 2026 |
-| [QoL.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.11.25/QoL.zip) | Original graphics with QoL improvements | November 25, 2026 |
+| [lowHDmain.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.06/lowHDmain.zip) | Main performance variant | December 6, 2026 |
+| [lowHDfiller.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.06/lowHDfiller.zip) | Filler accounts | December 6, 2026 |
+| [lowHDmin.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.06/lowHDmin.zip) | Minimal visuals | December 6, 2026 |
+| [lowHDpartial.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.06/lowHDpartial.zip) | More retained game visuals | December 6, 2026 |
+| [QoL.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.06/QoL.zip) | Original graphics with QoL improvements | December 6, 2026 |
 
-Use these ZIP assets, **not GitHub's automatic source-code archives**. The [0.17.10 launcher](https://github.com/celloboy126/D2R-Multigate-Launcher/releases/latest) bundles the same verified mod contents and offers installation tools.
+Use these ZIP assets, **not GitHub's automatic source-code archives**. The [0.18.0 launcher](https://github.com/celloboy126/D2R-Multigate-Launcher/releases/latest) bundles the same verified mod contents and offers installation tools.
 
 ## November 12 refresh
 
@@ -41,9 +43,9 @@ Main includes conservative 128×128 native-mip hair-control textures. Filler now
 
 ## What is included
 
-lowHD reduces visual content to lower resource use, particularly for multiple D2R accounts. Main, filler, min and the new partial package include the author-supplied shader `.bin` files; QoL contains no shader binaries. These are the current shader-inclusive packages, not older NOSHADERS archives.
+lowHD reduces visual content to lower resource use, particularly for multiple D2R accounts. Main, filler, min and the new partial package include the author-supplied shader `.bin` files; QoL includes only the targeted shaders needed for its added visuals. These are the current shader-inclusive packages, not older NOSHADERS archives.
 
-QoL preserves normal audio and cinematics and the original HD graphics apart from its targeted visual improvements: a gentler Thunderstorm effect without the full-screen flash, increased unique-monster saturation, and altered sprites for features such as transparent panels. It includes player metadata, fast exit to lobby, transparent click-through panels, make/join controls, automatic lobby game-name focus and full arrow-key game-menu navigation. The fresh mods also accept **Enter** to open the lobby from online character selection.
+QoL preserves normal audio and cinematics and the original HD graphics apart from its targeted visual improvements: a gentler Thunderstorm effect without the full-screen flash, increased unique-monster saturation, and targeted visual recognition support. It includes player metadata, fast exit to lobby, make/join controls, automatic lobby game-name focus and full arrow-key game-menu navigation. The fresh mods also accept **Enter** to open the lobby from online character selection.
 
 ## Installation
 
@@ -59,7 +61,7 @@ Optional low-graphics presets are in each lowHD package's `optimal_settings` fol
 
 ## Verification and download counts
 
-Each release includes **catalog.json** and **SHA256SUMS.txt**. Archive paths satisfy the launcher's strict installer, and every file is verified against the reviewed mod folders. The standalone ZIPs are byte-for-byte identical to the packages embedded in launcher 0.17.10.
+Each release includes **catalog.json** and **SHA256SUMS.txt**. Archive paths satisfy the launcher's strict installer, and every file is verified against the reviewed mod folders. The standalone ZIPs are byte-for-byte identical to the packages embedded in launcher 0.18.0.
 
 GitHub records each release asset's `download_count` in the [public release API](https://api.github.com/repos/celloboy126/lowHD/releases?per_page=100). These are download requests, not unique people or installations. Repeated downloads count again; installing an already bundled mod does not download another GitHub asset. No country tracking or launcher telemetry is added for these counts.
 
@@ -72,3 +74,5 @@ Original credits inside the packages are retained. Inspired by Gimli's TinyMod, 
 ## Optional extracted assets for partial
 
 The 0.17.0 launcher can copy missing extracted assets into **lowHDpartial only**. Install partial, extract game data using the launcher, then use **Copy extracted data into lowHDpartial** under lowHD / QoL mods. Existing files, zero-byte overrides and the partial build marker are preserved. Keep using `-mod lowHDpartial`. Expect substantial additional disk space; the confirmation shows the actual amount. Mod updates replace the expanded folder, so refresh extracted data and repeat the copy afterward.
+
+[Lightweight MPQ converter/editor](https://github.com/celloboy126/lowHD/releases/download/v2026.12.06/D2RMPQConverter.zip) · [Custom mod make/join guide](https://github.com/celloboy126/D2R-Multigate-Launcher/blob/HEAD/docs/CUSTOM-MOD-MAKE-JOIN.md)
